@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Custom
+data/raw/*
+data/processed/*
+models/*
+reports/*
